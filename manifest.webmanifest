@@ -1,0 +1,17 @@
+{
+  "name": "O Ladrão de Raios — Capítulo 1",
+  "short_name": "Ladrão de Raios",
+  "description": "Jogo de fã, sem fins lucrativos, do primeiro livro de Percy Jackson. Feito um capítulo por vez.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0a0816",
+  "theme_color": "#2c2a44",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
