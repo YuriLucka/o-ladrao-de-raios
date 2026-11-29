@@ -1,7 +1,7 @@
 // Keeps the game playable offline once it has been opened: the page and its icons are cached on
 // install, and every file the game fetches later (the hashed scripts) is cached as it comes.
 // tools/deploy-pages.sh stamps VERSION with the commit, so each deploy replaces what players have.
-const VERSION = 'ladrao-6be6877';
+const VERSION = 'ladrao-3398a10';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
